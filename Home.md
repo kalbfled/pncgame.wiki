@@ -1,4 +1,4 @@
-#Engine v1.0
+#Engine and Schema v1.0
 This page documents the types of prerequisites and consequences the engine supports.  See pncgame.xsd for schema details.  Note that locations and events cannot be given an Id value less than 1 because location 0 always represents the player's inventory.  (This is hard-coded in pncgame.js --> PointAndClickEvent.fromXMLNode.)
 
 ##Prerequisites
