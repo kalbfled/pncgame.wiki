@@ -6,7 +6,7 @@ This page documents the types of prerequisites and consequences the engine suppo
 2 noitem - The item given by "itemid" must not be in the location given by the node's value.
 
 ##Consequences
-1 audio - Set the file referenced by the node's value as the value of the "src" attribute for the "source" element referenced by PointAndClickGame.audio_source_fx.  Note that PointAndClickGame includes the audio_source_soundtrack property, but the schema does not yet accommodate soundtrack music.  You are free to include an "audio" element in the containing HTML page that plays music, but the engine will not manipulate it unless you give it an extension function.
-2 item - Move a the item specified by the "itemid" attribute to the location given by the node's value.
+1 audio - Set the file referenced by the node's value as the value of the "src" attribute for the 1"source" element referenced by PointAndClickGame.audio_source_fx.  Note that PointAndClickGame 1includes the audio_source_soundtrack property, but the schema does not yet accommodate 1soundtrack music.  You are free to include an "audio" element in the containing HTML page that 1plays music, but the engine will not manipulate it unless you give it an extension function.
+2 item - Move a the item specified by the "itemid" attribute to the location given by the node's 2value.
 3 location - Set the value of the game's "player_location" attribute to the node's value.
 4 message - Add the node's value to the message buffer.
